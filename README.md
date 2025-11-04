@@ -2,6 +2,8 @@
 
 Full Stack приложение для потокового анализа CSV (Java 17 + Spring Boot, Angular 17 + NgRx).
 
+Видео работы и большой файл https://drive.google.com/drive/folders/1wn8d_VYuCC80l4sECoV56c6v0zVjwBdO?usp=sharing
+
 ## Запуск в Docker
 
 ```bash
