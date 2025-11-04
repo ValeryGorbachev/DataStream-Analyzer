@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: datastream-analyzer
+
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: password
+    jpa:
+      database-platform: org.hibernate.dialect.H2Dialect
+      hibernate:
+        ddl-auto: update
+    h2:
+      console:
+        enabled: true
+        path: /h2-console
+
+server:
+  port: 8080
+  tomcat:
+    max-swallow-size: 52428800
+
+logging:
+  level:
+    com.lab.datastreamanalyzer: DEBUG
+    org.springframework.web: DEBUG
+
+file:
+  upload:
+    max-size: 50MB
+    temp-dir: ./temp
